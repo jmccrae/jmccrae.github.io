@@ -1,3 +1,15 @@
+- id: sherly2027machine
+  type: Book
+  title: "Machine Translation: Best Practices using Deep Learning and Generative AI"
+  author:
+    - Elizabeth Sherly
+    - Leena G. Pillai
+    - Kavya Manohar
+    - John P. McCrae
+  publisher: Chapman & Hall
+  isbn: 978-1-032-97232-9
+  year: "2027"
+  url: https://www.routledge.com/Machine-Translation-Best-Practices-using-Deep-Learning-and-Generative-AI/Sherly-Pillai-Manohar-McCrae/p/book/9781032972329
 - id: adelani2026speech
   type: Conference
   title: "Speech Translation and Metrics in 2026: Findings of the IWSLT Campaign"
@@ -93,18 +105,6 @@
   pages: 1065-1076
   url: https://aclanthology.org/2026.bea-1.75/
   doi: 10.18653/v1/2026.bea-1.75
-- id: sherly2027machine
-  type: Book
-  title: "Machine Translation: Best Practices using Deep Learning and Generative AI"
-  author:
-    - Elizabeth Sherly
-    - Leena G. Pillai
-    - Kavya Manohar
-    - John P. McCrae
-  publisher: Chapman & Hall
-  isbn: 978-1-032-97232-9
-  year: "2027"
-  url: https://www.routledge.com/Machine-Translation-Best-Practices-using-Deep-Learning-and-Generative-AI/Sherly-Pillai-Manohar-McCrae/p/book/9781032972329
 - id: platzgummer2026versteasch
   type: Article
   title: "Versteasch du mi? Computational and socio-linguistic perspectives on GenAI, LLMs and non-standard language"

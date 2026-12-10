@@ -1,3 +1,98 @@
+- id: adelani2026speech
+  type: Conference
+  title: "Speech Translation and Metrics in 2026: Findings of the IWSLT Campaign"
+  author:
+    - David Ifeoluwa Adelani
+    - Victor Agostinelli
+    - Antonios Anastasopoulos
+    - Luisa Bentivogli
+    - Ondřej Bojar
+    - Sébastien Bratières
+    - Marine Carpuat
+    - Fabrício Carraro
+    - Roldano Cattoni
+    - Mauro Cettolo
+    - Lizhong Chen
+    - Marcello Federico
+    - Marco Gaido
+    - Mahendra Gupta
+    - HyoJung Han
+    - Ali Hatami
+    - Lewis C. Howe
+    - Dávid Javorský
+    - Yejin Jeon
+    - Marek Kasztelnik
+    - Antoine Laurent
+    - Danni Liu
+    - Nam Luu
+    - Min Ma
+    - Dominik Macháček
+    - Marie Maltais
+    - Evgeny Matusov
+    - John McCrae
+    - Chutong Meng
+    - Chandresh Kumar Maurya
+    - Mohammad Mohammadamini
+    - Yasmin Moslem
+    - Kenton Murray
+    - Satoshi Nakamura
+    - Matteo Negri
+    - Jan Niehues
+    - Atul Kr. Ojha
+    - John E. Ortega
+    - Siqi Ouyang
+    - Sara Papi
+    - Peter Polák
+    - Fabian Retkowski
+    - Stephanny Sánchez
+    - Beatrice Savoldi
+    - Claytone Sikasote
+    - Matthias Sperber
+    - Sebastian Stüker
+    - Katsuhito Sudoh
+    - Marie Tahon
+    - Marco Turchi
+    - Alexander Waibel
+    - Patrick Wilken
+    - Rodolfo Joel Zevallos
+    - Vilem Zouhar
+    - Maike Züfle
+  booktitle: Proceedings of the 23rd International Conference on Spoken Language Translation (IWSLT 2026)
+  editor:
+    - Elizabeth Salesky
+    - Antonios Anastasopoulos
+    - Matteo Negri
+    - Marcello Federico
+  publisher: Association for Computational Linguistics
+  year: "2026"
+  pages: 336-422
+  url: https://aclanthology.org/2026.iwslt-1.39/
+  doi: 10.18653/v1/2026.iwslt-1.39
+- id: stearns2026uogal
+  type: Workshop
+  title: "uogal at BEA 2026 Shared Task 1: Ensemble of Multilingual Encoders with NMT Augmentation for L1-Aware Vocabulary Difficulty Prediction"
+  author:
+    - Bernardo Stearns
+    - John P. McCrae
+    - Thomas Gaillat
+    - Jefkine Kafunah
+  booktitle: Proceedings of the 21st Workshop on Innovative Use of NLP for Building Educational Applications (BEA 2026)
+  editor:
+    - Ekaterina Kochmar
+    - Bashar Alhafni
+    - Stefano Bannò
+    - Marie Bexte
+    - Jill Burstein
+    - Andrea Horbach
+    - Ronja Laarmann-Quante
+    - Anais Tack
+    - Victoria Yaneva
+    - Zheng Yuan
+  publisher: Association for Computational Linguistics
+  year: "2026"
+  pages: 1065-1076
+  url: https://aclanthology.org/2026.bea-1.75/
+  doi: 10.18653/v1/2026.bea-1.75
 - id: sherly2027machine
   type: Book
   title: "Machine Translation: Best Practices using Deep Learning and Generative AI"

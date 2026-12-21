@@ -43,7 +43,7 @@
     {% if paper.author %}
     {% for author in paper.author %}{% if forloop.first %}{% elsif forloop.last %} and {% else %}, {% endif %}{{ author }}{% endfor %}
     {% endif %}
-    {% if paper.editor %}    
+    {% if paper.editor and paper.type != "InCollection" %}
     <i>{% for editor in paper.editor %}{% if forloop.first %}{% elsif forloop.last %} and {% else %}, {% endif %}{{ editor }}{% endfor %} (eds)</i>
     {% endif %}
     {% if paper.type == "InProceedings" or paper.type == "Conference" or paper.type == "Workshop" %}
@@ -51,7 +51,7 @@
     {% elsif paper.type == "Article" %}
     <i>{{ paper.journal }}</i>, {% if paper.volume %}{{ paper.volume }}{% if paper.number %}({{ paper.number }}){% endif %}{% endif %}{% if paper.pages %}pp {{ paper.pages }}, {% endif %}
     {% elsif paper.type == "InCollection" %}
-    In: <i>{{ paper.booktitle }}</i>{% if paper.editor %}{% for editor in paper.editor %}{% if forloop.last %} and {% elsif forloop.first %}{% else %}, {% endif %}{{ editor }}{% endfor %} (eds){% endif %}{% if paper.pages %}pp {{ paper.pages }}, {% endif %}
+    In: <i>{{ paper.booktitle }}</i>, {% if paper.editor %}{% for editor in paper.editor %}{% if forloop.first %}{% elsif forloop.last %} and {% else %}, {% endif %}{{ editor }}{% endfor %} (eds), {% endif %}{% if paper.pages %}pp {{ paper.pages }}, {% endif %}
     {% elsif paper.type == "Book" %}
     <i>{{ paper.publisher }}</i>, 
     {% elsif paper.type == "Proceedings" %}

@@ -167,9 +167,26 @@
     - John P. McCrae
     - Omnia Zayed
     - Paul Buitelaar
-  booktitle: "EMNLP 2026 Workshop on Uncertainty-Aware NLP (UncertaiNLP)"
+  booktitle: "The Proceedings of the Third Workshop on Uncertainty-Aware NLP"
+  editor:
+    - Wilker Aziz
+    - Jonathan Berant
+    - Bryan Eikema
+    - Evgenia Ilia
+    - Marie-Catherine de Marneffe
+    - Barbara Plank
+    - Artem Shelmanov
+    - Swabha Swayamdipta
+    - Jörg Tiedemann
+    - Artem Vazhentsev
+    - Raúl Vázquez
+    - Chrysoula Zerva
+  publisher: Association for Computational Linguistics
+  pages: 570-589
+  isbn: 979-8-89176-486-6
+  doi: 10.18653/2026.uncertainlp-main.35
   year: "2026"
-  url: https://openreview.net/forum?id=4jUsnq2cDA
+  url: https://aclanthology.org/2026.uncertainlp-main.35/
   description: "Fine-grained opinion analysis enables a detailed understanding of expressed sentiments and their corresponding targets. However, annotating domain-specific datasets requires substantial human effort and financial resources. To address this limitation, we investigate the feasibility of using large language models (LLMs) as automatic annotators for fine-grained opinion analysis. We use a declarative annotation pipeline to reduce prompt engineering when identifying fine-grained opinion spans, and compare rule-based voting against an LLM-based adjudicator for reconciling conflicting predictions. We trial the pipeline across different model sizes on the Aspect Sentiment Triplet Extraction (ASTE) and Aspect-Category-Opinion-Sentiment (ACOS) tasks. Our findings indicate a critical performance bifurcation: LLMs are reliable at the span level yet struggle to faithfully reproduce the relational structures connecting those spans. The better aggregation strategy depends on this complexity: voting suffices for triplets, while quadruples require an adjudicator that re-reads the source. Treating annotator disagreement as an informative signal rather than noise, we further show that agreement between LLM annotators is a calibrated predictor of correctness and can be used to delegate cases with high annotator disagreement to humans."
 - id: hashmi2026cor
   type: Article
@@ -188,8 +205,10 @@
 - id: mccrae2026open
   type: Workshop
   title: "Open English NameNet: Extending English Wordnet with Names"
+  author:
+    - John P. McCrae
   booktitle: "Proceedings of 10th Workshop on Linked Data in Linguistics (LDL-2026)"
-  editors:
+  editor:
   - John P. McCrae
   - Katerina Gkirtzou
   - Fahad Khan
@@ -205,8 +224,13 @@
 - id: mccrae2026bridging
   type: Workshop
   title: "Bridging the Gap between Ontologies and Dictionaries: Requirements and Implementation of a New Core for OntoLex-Lemon"
+  author:
+    - John P. McCrae
+    - Jorge Gracia
+    - Fahad Khan
+    - Philipp Cimiano
   booktitle: "Proceedings of 10th Workshop on Linked Data in Linguistics (LDL-2026)"
-  editors:
+  editor:
   - John P. McCrae
   - Katerina Gkirtzou
   - Fahad Khan
@@ -225,7 +249,7 @@
   author:
     - John P. McCrae
   booktitle: "International Encyclopedia of Language and Linguistics, 3e."
-  editors:
+  editor:
     - Hilary Nesi
     - Petar Milin
   publisher: Elsevier
@@ -248,7 +272,7 @@
   url: http://www.lrec-conf.org/proceedings/lrec2026/pdf/2026.lrec2026-1.293.pdf
   pages: 3662-3671
   doi: 10.63317/5eaqyq2rwc43
-  editors: 
+  editor:
   - Stelios Piperidis
   - Núria Bel
   - Henk van den Heuvel
@@ -269,7 +293,7 @@
   url: http://www.lrec-conf.org/proceedings/lrec2026/pdf/2026.lrec2026-1.933.pdf
   pages: 11916-11925
   doi: 10.63317/2hv5jxde5mv5
-  editors: 
+  editor:
   - Stelios Piperidis
   - Núria Bel
   - Henk van den Heuvel
@@ -290,7 +314,7 @@
   url: http://www.lrec-conf.org/proceedings/lrec2026/pdf/2026.lrec2026-1.62.pdf
   pages: 828-837
   doi: 10.63317/2bvpcczgao2t
-  editors: 
+  editor:
   - Stelios Piperidis
   - Núria Bel
   - Henk van den Heuvel
@@ -337,7 +361,7 @@
   author:
     - M.A. Waskow
     - John P. McCrae
-  editors:
+  editor:
     - Christian Wartena
     - Ulrich Heid
   booktitle: "Proceedings of the 21st Conference on Natural Language Processing (KONVENS 2025): Workshops"
@@ -657,7 +681,7 @@
   url: "https://aclanthology.org/2024.wildre-1.3.pdf"
   description: "This paper describes the structure and findings of the WILDRE 2024 shared task on Code-mixed Less-resourced Sentiment Analysis for Indo-Aryan Languages. The participants were asked to submit the test data’s final prediction on CodaLab. A total of fourteen teams registered for the shared task. Only four participants submitted the system for evaluation on CodaLab, with only two teams submitting the system description paper. While all systems show a rather promising performance, they outperform the baseline scores."
   pages: "17-23"
-  editors:
+  editor:
     - Girish Nath Jha
     - Sobha L.
     - Kalika Bali
@@ -692,7 +716,7 @@
   url: "https://aclanthology.org/2024.lt4hala-1.2.pdf"
   description: "POS-tagging is typically considered a fundamental text preprocessing task, with a variety of downstream NLP tasks and techniques being dependent on the availability of POS-tagged corpora. As such, POS-taggers are important precursors to further NLP tasks, and their accuracy can impact the potential accuracy of these dependent tasks. While a variety of POS-tagging methods have been developed which work well with modern languages, historical languages present orthographic and editorial challenges which require special attention. The effectiveness of POS-taggers developed for modern languages is reduced when applied to Old Irish, with its comparatively complex orthography and morphology. This paper examines some of the obstacles to POS-tagging Old Irish text, and shows that inconsistencies between extant annotated corpora reduce the quantity of data available for use in training POS-taggers. The development of a multi-layer neural network model for POS-tagging Old Irish text is described, and an experiment is detailed which demonstrates that this model outperforms a variety of off-the-shelf POS-taggers. Moreover, this model sets a new benchmark for POS-tagging diplomatically edited Old Irish text."
   pages: "11-21"
-  editors:
+  editor:
     - Rachele Sprugnoli
     - Marco Passarotti
 - id: dereza2024findings
@@ -713,7 +737,7 @@
   url: "https://aclanthology.org/2024.sigtyp-1.19.pdf"
   description: "This paper discusses the organisation and findings of the SIGTYP 2024 Shared Task on Word Embedding Evaluation for Ancient and Historical Languages. The shared task was split into the constrained and unconstrained tracks and involved solving either 3 or 5 problems for either 13 or 16 ancient and historical languages belonging to 4 language families, and making use of 6 different scripts. There were 14 registrations in total, of which 3 teams submitted to each track. Out of these 6 submissions, 2 systems were successful in the constrained setting and another 2 in the uncon- strained setting, and 4 system description papers were submitted by different teams. The best average result for morphological feature prediction was about 96%, while the best average results for POS-tagging and lemmatisation were 96% and 94% respectively. At the word level, the winning team could not achieve a higher average accuracy across all 16 languages than 5.95%, which demonstrates the difficulty of this problem. At the character level, the best average result over 16 languages 55.62%"
   pages: "160-172"
-  editors:
+  editor:
     - Michael Hahn
     - Alexey Sorokin
     - Ritesh Kumar
@@ -758,7 +782,7 @@
   license: cc-by
   description: "The development of ontologies in various languages is attracting attention as the amount of multilingual data available on the web increases. Cross-lingual ontology matching facilitates interoperability amongst ontologies in different languages. Although supervised machine learning-based methods have shown good performance on ontology matching, their application to the cross-lingual setting is limited by the availability of training data. Current state-of-the-art unsupervised methods for cross-lingual ontology matching focus on lexical similarity between entities. These approaches follow a two-stage pipeline where the entities are translated into a common language using a translation service in the first step followed by computation of lexical similarity between the translations to match the entities in the second step. In this paper we introduce a novel ontology matching method based on the fusion of structural similarity and cross-lingual semantic similarity. We carry out experiments using 3 language pairs and report substantial improvements on the performance of the lexical methods thus showing the effectiveness of our proposed approach. To the best of our knowledge this is the first work which tackles the problem of unsupervised ontology matching in the cross-lingual setting by leveraging both structural and semantic embeddings."
   pages: "11-21"
-  editors:
+  editor:
     - Christian Chiarcos
     - Katerina Gkirtzou
     - Maxim Ionov
@@ -812,7 +836,7 @@
   url: "https://aclanthology.org/2024.ldl-1.9.pdf"
   description: "Corpus data is the main source of data for natural language processing applications, however no standard or model for corpus data has become predominant in the field. Linguistic linked data aims to provide methods by which data can be made findable, accessible, interoperable and reusable (FAIR). However, current attempts to create a linked data format for corpora have been unsuccessful due to the verbose and specialised formats that they use. In this work, we present the Teanga data model, which uses a layered annotation model to capture all NLP-relevant annotations. We present the YAML serializations of the model, which is concise and uses a widely-deployed format, and we describe how this can be interpreted as RDF. Finally, we demonstrate three examples of the use of the Teanga data model for syntactic annotation, literary analysis and multilingual corpora."
   pages: "66-74"
-  editors:
+  editor:
     - Christian Chiarcos
     - Katerina Gkirtzou
     - Maxim Ionov
@@ -4964,34 +4988,6 @@
     under the Horizon 2020 INFRAIA call, with the topic Integrating Activities for
     Starting Communities. The project is planned to start in January 2018
   open: true
-  title:
-    ELEXIS - a European infrastructure fostering cooperation and infor-mation
-    exchange among lexicographical research communities
-  year: "2018"
-- id: mccrae2018mapping
-  type: Conference
-  author:
-    - John P. McCrae
-  booktitle: Proceedings of the 9th Global WordNet Conference
-  title: Mapping WordNet Instances to Wikipedia
-  year: "2018"
-- id: mccrae2018towards
-  type: Conference
-  author:
-    - John P. McCrae
-    - Ian Wood
-    - Amanda Hicks
-  booktitle: Proceedings of the 9th Global WordNet Conference
-  title: Towards a Crowd-Sourced WordNet for Colloquial English
-  year: "2018"
-- id: pedersen2018elexis
-  type: Conference
-  author:
-    - Bolette Pedersen
-    - John McCrae
-    - Carole Tiberius
-    - Simon Krek
-  booktitle: Proceedings of the 9th Global WordNet Conference
   title:
     ELEXIS - a European infrastructure fostering cooperation and infor-mation
     exchange among lexicographical research communities
